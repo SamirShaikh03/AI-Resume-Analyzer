@@ -32,6 +32,7 @@ instance/
 *.pdf
 *.docx
 *.doc
+PPT_Guide.md
 
 # Logs
 *.log
