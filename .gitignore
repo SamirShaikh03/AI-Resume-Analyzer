@@ -28,6 +28,11 @@ instance/
 .env
 .env.local
 
+# Document files (project docs, reports, presentations)
+*.pdf
+*.docx
+*.doc
+
 # Logs
 *.log
 logs/
