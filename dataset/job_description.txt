@@ -1,0 +1,45 @@
+Job Title: Junior Software Developer / Data Analyst
+
+Company: TechSolutions Inc.
+
+Location: Bangalore, India (Hybrid)
+
+Job Description:
+We are looking for a motivated Junior Software Developer with a passion for data analysis
+and software development. The ideal candidate will work with our engineering team to build
+and maintain web applications, analyze datasets, and contribute to machine learning projects.
+
+Responsibilities:
+- Develop and maintain web applications using Python, Django, or Flask
+- Write clean, efficient, and well-documented code
+- Perform data analysis using Python libraries such as Pandas and NumPy
+- Build and deploy machine learning models using Scikit-learn or TensorFlow
+- Create data visualizations using Matplotlib, Seaborn, or Tableau
+- Design and manage databases using SQL and MongoDB
+- Collaborate with cross-functional teams using Agile methodologies
+- Use Git and GitHub for version control and code collaboration
+- Write unit tests to ensure code quality and reliability
+- Deploy applications on cloud platforms like AWS or Heroku
+
+Required Skills:
+- Programming: Python, Java, JavaScript
+- Web Development: HTML, CSS, React, Flask, REST API
+- Data Science: Pandas, NumPy, Scikit-learn, Data Analysis, Data Visualization
+- Machine Learning: Regression, Classification, Model Deployment
+- Databases: SQL, MySQL, MongoDB
+- Tools: Git, GitHub, Docker, Linux, VS Code
+- Cloud: AWS, Heroku
+- Soft Skills: Communication, Teamwork, Problem Solving, Time Management
+
+Preferred Qualifications:
+- Bachelor's degree in Computer Science or related field
+- Familiarity with Agile/Scrum development practices
+- Experience with CI/CD pipelines and Jenkins
+- Knowledge of TensorFlow or PyTorch
+- Personal projects or GitHub portfolio demonstrating coding skills
+
+Benefits:
+- Competitive salary with annual bonuses
+- Flexible work schedule
+- Learning and development opportunities
+- Health insurance and wellness programs

@@ -1,0 +1,161 @@
+# ============================================
+# Skills Database for AI Resume Analyzer
+# One skill per line, lines starting with # are comments
+# ============================================
+
+# --- Programming Languages ---
+python
+java
+javascript
+c
+c++
+c#
+r
+go
+rust
+kotlin
+swift
+typescript
+ruby
+php
+scala
+perl
+matlab
+dart
+lua
+shell scripting
+bash
+
+# --- Web Development ---
+html
+css
+react
+angular
+vue.js
+node.js
+express.js
+django
+flask
+spring boot
+bootstrap
+tailwind css
+jquery
+rest api
+graphql
+next.js
+wordpress
+asp.net
+ruby on rails
+fastapi
+svelte
+
+# --- Data Science & Machine Learning ---
+machine learning
+deep learning
+data analysis
+data visualization
+natural language processing
+computer vision
+tensorflow
+pytorch
+keras
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+tableau
+power bi
+statistics
+data mining
+big data
+apache spark
+hadoop
+data preprocessing
+feature engineering
+model deployment
+regression
+classification
+clustering
+
+# --- Databases ---
+sql
+mysql
+postgresql
+mongodb
+sqlite
+oracle
+redis
+firebase
+cassandra
+dynamodb
+neo4j
+elasticsearch
+
+# --- Cloud Computing & DevOps ---
+aws
+azure
+google cloud
+docker
+kubernetes
+jenkins
+terraform
+ansible
+ci/cd
+linux
+git
+github
+gitlab
+heroku
+netlify
+vercel
+nginx
+apache
+
+# --- Mobile Development ---
+android development
+ios development
+flutter
+react native
+xamarin
+android studio
+xcode
+mobile ui design
+
+# --- Cybersecurity ---
+cybersecurity
+network security
+penetration testing
+encryption
+ethical hacking
+
+# --- Software Engineering ---
+agile
+scrum
+jira
+object oriented programming
+design patterns
+microservices
+software testing
+unit testing
+api development
+system design
+version control
+debugging
+
+# --- Soft Skills ---
+communication
+teamwork
+leadership
+problem solving
+critical thinking
+time management
+project management
+presentation skills
+adaptability
+creativity
+attention to detail
+collaboration
+decision making
+conflict resolution
+work ethic

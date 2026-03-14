@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Resume Analyzer</string>
+    <string name="app_tagline">AI-powered candidate screening for hiring teams</string>
+
+    <string name="dashboard_title">Screen candidate resumes faster and consistently</string>
+    <string name="dashboard_subtitle">Upload candidate resumes to get match scores, skill coverage, and hiring insights for shortlisting.</string>
+    <string name="upload_resume">Start Screening</string>
+    <string name="view_previous_analysis">View Last Screening Result</string>
+    <string name="resume_features">Candidate match score\nDetected role skills\nMissing required skills\nHiring insights for shortlisting</string>
+
+    <string name="upload_title">Upload Candidate Resume</string>
+    <string name="upload_subtitle">Select a candidate resume file (PDF, DOC, DOCX) to run AI screening.</string>
+    <string name="select_pdf_file">Select Resume File (PDF, DOC, DOCX)</string>
+    <string name="analyze_resume">Run Screening</string>
+    <string name="no_file_selected">No file selected</string>
+
+    <string name="analysis_result_title">Candidate Screening Result</string>
+    <string name="analyze_another">Screen Another Candidate</string>
+    <string name="back_to_dashboard">Back to Dashboard</string>
+
+    <string name="no_previous_result">No previous screening result found. Upload a candidate resume first.</string>
+    <string name="splash_logo_desc">App logo</string>
+
+    <string name="what_you_get">Screening outputs</string>
+    <string name="no_previous_analysis_yet">No screening history yet</string>
+    <string name="recent_analyses_saved">Screenings saved: %1$d</string>
+
+    <string name="resume_score_label">Candidate Match Score</string>
+    <string name="detected_skills_label">Detected Role Skills</string>
+    <string name="missing_skills_label">Missing Required Skills</string>
+    <string name="suggestions_label">Hiring Insights</string>
+
+    <string name="score_default">0</string>
+    <string name="skills_found_zero">0 skills found</string>
+    <string name="skills_found_count">%1$d skills found</string>
+    <string name="skills_missing_zero">0 skills missing</string>
+    <string name="skills_missing_count">%1$d skills missing</string>
+    <string name="no_skills_detected_chip">No role skills detected</string>
+    <string name="no_skill_gaps_chip">No major skill gaps detected</string>
+    <string name="strong_resume_msg">No extra hiring notes right now.</string>
+
+    <string name="insight_ai_title">AI</string>
+    <string name="insight_ai_subtitle">Role-aware NLP screening</string>
+    <string name="insight_score_title">100</string>
+    <string name="insight_score_subtitle">Normalized candidate score</string>
+
+    <string name="unknown_file_name">Unknown file</string>
+    <string name="toast_select_file_first">Please select a candidate resume first</string>
+    <string name="toast_failed_read_pdf">Failed to read the selected resume file.</string>
+    <string name="toast_backend_error_prefix">Backend error: %1$s</string>
+    <string name="toast_server_error_code">Server returned error code: %1$d</string>
+    <string name="toast_unknown_network_error">Unknown network error</string>
+    <string name="toast_backend_unreachable">Could not reach backend. Start Flask server and verify BASE_URL in RetrofitClient.</string>
+    <string name="toast_generic_error">Error: %1$s</string>
+    <string name="status_screening_in_progress">Running candidate screening. Please wait...</string>
+
+    <string name="download_report_pdf">Download Report (PDF)</string>
+    <string name="toast_prepare_pdf_failed">Could not prepare the PDF report.</string>
+    <string name="toast_pdf_saved">Report saved successfully.</string>
+    <string name="toast_pdf_save_failed">Failed to save report.</string>
+    <string name="toast_pdf_create_cancelled">Report download canceled.</string>
+    <string name="pdf_report_default_name">candidate_screening_report.pdf</string>
+    <string name="pdf_section_detected">Detected Skills</string>
+    <string name="pdf_section_missing">Missing Skills</string>
+    <string name="pdf_section_insights">Hiring Insights</string>
+    <string name="pdf_generated_on">Generated on: %1$s</string>
+    <string name="pdf_none">None</string>
+    <string name="toast_unsupported_file">Unsupported file type. Choose PDF, DOC, or DOCX.</string>
+</resources>
