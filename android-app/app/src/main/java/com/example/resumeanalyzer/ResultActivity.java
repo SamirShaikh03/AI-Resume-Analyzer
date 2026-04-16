@@ -123,7 +123,7 @@ public class ResultActivity extends AppCompatActivity {
         btnDownloadReport.setOnClickListener(v -> openCreatePdfDocument());
 
         btnBackHome.setOnClickListener(v -> {
-            Intent intent = new Intent(ResultActivity.this, MainActivity.class);
+            Intent intent = new Intent(ResultActivity.this, RecruiterDashboardActivity.class);
             intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
             startActivity(intent);
             overridePendingTransition(R.anim.fade_in, R.anim.fade_out);

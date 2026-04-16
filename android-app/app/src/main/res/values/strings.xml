@@ -10,10 +10,18 @@
     <string name="resume_features">Candidate match score\nDetected role skills\nMissing required skills\nHiring insights for shortlisting</string>
 
     <string name="upload_title">Upload Candidate Resume</string>
-    <string name="upload_subtitle">Select a candidate resume file (PDF, DOC, DOCX) to run AI screening.</string>
-    <string name="select_pdf_file">Select Resume File (PDF, DOC, DOCX)</string>
+    <string name="upload_subtitle">Enter candidate details and select a PDF resume to run AI screening.</string>
+    <string name="select_pdf_file">Select Resume PDF</string>
     <string name="analyze_resume">Run Screening</string>
     <string name="no_file_selected">No file selected</string>
+
+    <string name="candidate_details_title">Candidate Details</string>
+    <string name="candidate_name_hint">Candidate full name *</string>
+    <string name="candidate_email_hint">Candidate email *</string>
+    <string name="candidate_phone_hint">Phone (optional)</string>
+    <string name="candidate_college_hint">College (optional)</string>
+    <string name="candidate_year_hint">Graduation year (optional)</string>
+    <string name="candidate_name_required">Candidate name is required.</string>
 
     <string name="analysis_result_title">Candidate Screening Result</string>
     <string name="analyze_another">Screen Another Candidate</string>
@@ -66,5 +74,43 @@
     <string name="pdf_section_insights">Hiring Insights</string>
     <string name="pdf_generated_on">Generated on: %1$s</string>
     <string name="pdf_none">None</string>
-    <string name="toast_unsupported_file">Unsupported file type. Choose PDF, DOC, or DOCX.</string>
+    <string name="toast_unsupported_file">Unsupported file type. Choose a PDF file.</string>
+
+    <string name="auth_login_title">Recruiter Login</string>
+    <string name="auth_login_subtitle">Sign in to access recruiter dashboard and analytics.</string>
+    <string name="auth_email_hint">Email</string>
+    <string name="auth_password_hint">Password</string>
+    <string name="auth_name_hint">Full name</string>
+    <string name="auth_phone_hint">Phone (optional)</string>
+    <string name="auth_company_hint">Company (optional)</string>
+    <string name="auth_designation_hint">Designation (optional)</string>
+    <string name="auth_login_button">Login</string>
+    <string name="auth_signup_button">Create Account</string>
+    <string name="auth_go_signup">New recruiter? Create an account</string>
+    <string name="auth_go_login">Already have an account? Login</string>
+    <string name="auth_logout">Logout</string>
+    <string name="auth_signup_title">Recruiter Signup</string>
+    <string name="auth_invalid_email">Enter a valid email address.</string>
+    <string name="auth_password_min">Password must be at least 6 characters.</string>
+    <string name="auth_name_required">Name is required.</string>
+    <string name="auth_network_failed">Network request failed. Check backend connectivity.</string>
+    <string name="auth_login_failed_code">Login failed (HTTP %1$d).</string>
+    <string name="auth_signup_failed_code">Signup failed (HTTP %1$d).</string>
+    <string name="auth_session_token_missing">Session token missing in server response.</string>
+    <string name="auth_session_expired">Your session expired. Please login again.</string>
+
+    <string name="dashboard_welcome_placeholder">Welcome</string>
+    <string name="dashboard_default_recruiter_name">Recruiter</string>
+    <string name="dashboard_welcome_name">Welcome, %1$s</string>
+    <string name="dashboard_welcome_name_company">Welcome, %1$s (%2$s)</string>
+    <string name="dashboard_overview_subtitle">View analytics, rankings, and continue candidate screening.</string>
+    <string name="dashboard_btn_screen_candidate">Screen Candidate</string>
+    <string name="dashboard_btn_refresh">Refresh</string>
+    <string name="dashboard_analytics_title">Screening Analytics</string>
+    <string name="dashboard_top_candidates_title">Top Candidates</string>
+    <string name="dashboard_loading">Loading...</string>
+    <string name="dashboard_summary_unavailable">Analytics unavailable right now.</string>
+    <string name="dashboard_rankings_unavailable">Rankings unavailable right now.</string>
+    <string name="dashboard_rankings_empty">No candidate screenings found yet.</string>
+    <string name="dashboard_summary_template">Total screenings: %1$d\nUnique candidates: %2$d\nAverage score: %3$.2f\nHighest score: %4$d\nLowest score: %5$d</string>
 </resources>

@@ -7,7 +7,9 @@ import android.database.Cursor;
 import android.net.Uri;
 import android.os.Bundle;
 import android.provider.OpenableColumns;
+import android.util.Patterns;
 import android.view.View;
+import android.widget.EditText;
 import android.widget.ProgressBar;
 import android.widget.TextView;
 import android.widget.Toast;
@@ -45,6 +47,12 @@ public class UploadActivity extends AppCompatActivity {
     private MaterialButton btnAnalyze;
     private ProgressBar progressBar;
 
+    private EditText etCandidateName;
+    private EditText etCandidateEmail;
+    private EditText etCandidatePhone;
+    private EditText etCandidateCollege;
+    private EditText etCandidateGradYear;
+
     private Uri selectedFileUri = null;
     private ObjectAnimator pulseAnimatorX;
     private ObjectAnimator pulseAnimatorY;
@@ -76,6 +84,12 @@ public class UploadActivity extends AppCompatActivity {
         btnAnalyze = findViewById(R.id.btnAnalyze);
         progressBar = findViewById(R.id.progressBar);
 
+        etCandidateName = findViewById(R.id.etCandidateName);
+        etCandidateEmail = findViewById(R.id.etCandidateEmail);
+        etCandidatePhone = findViewById(R.id.etCandidatePhone);
+        etCandidateCollege = findViewById(R.id.etCandidateCollege);
+        etCandidateGradYear = findViewById(R.id.etCandidateGradYear);
+
         btnSelectFile.setOnClickListener(v -> openFilePicker());
         btnAnalyze.setOnClickListener(v -> uploadResume());
     }
@@ -83,12 +97,7 @@ public class UploadActivity extends AppCompatActivity {
     private void openFilePicker() {
         Intent intent = new Intent(Intent.ACTION_OPEN_DOCUMENT);
         intent.addCategory(Intent.CATEGORY_OPENABLE);
-        intent.setType("*/*");
-        intent.putExtra(Intent.EXTRA_MIME_TYPES, new String[]{
-                "application/pdf",
-                "application/msword",
-                "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-        });
+        intent.setType("application/pdf");
         filePickerLauncher.launch(intent);
     }
 
@@ -108,6 +117,21 @@ public class UploadActivity extends AppCompatActivity {
     private void uploadResume() {
         if (selectedFileUri == null) {
             Toast.makeText(this, getString(R.string.toast_select_file_first), Toast.LENGTH_SHORT).show();
+            return;
+        }
+
+        String fullName = etCandidateName.getText().toString().trim();
+        String email = etCandidateEmail.getText().toString().trim().toLowerCase();
+        String phone = etCandidatePhone.getText().toString().trim();
+        String college = etCandidateCollege.getText().toString().trim();
+        String graduationYear = etCandidateGradYear.getText().toString().trim();
+
+        if (fullName.isEmpty()) {
+            etCandidateName.setError(getString(R.string.candidate_name_required));
+            return;
+        }
+        if (!Patterns.EMAIL_ADDRESS.matcher(email).matches()) {
+            etCandidateEmail.setError(getString(R.string.auth_invalid_email));
             return;
         }
 
@@ -131,7 +155,15 @@ public class UploadActivity extends AppCompatActivity {
             RequestBody requestBody = RequestBody.create(MediaType.parse(mimeType), tempFile);
             MultipartBody.Part filePart = MultipartBody.Part.createFormData("resume", tempFile.getName(), requestBody);
 
-            Call<AnalysisResult> call = RetrofitClient.getApi().analyzeResume(filePart);
+            Call<AnalysisResult> call = RetrofitClient.getApi(this).analyzeResume(
+                    filePart,
+                    createPart(fullName),
+                    createPart(email),
+                    createPartOrNull(phone),
+                    createPartOrNull(college),
+                    createPartOrNull(graduationYear)
+            );
+
             call.enqueue(new Callback<AnalysisResult>() {
                 @Override
                 public void onResponse(Call<AnalysisResult> call, Response<AnalysisResult> response) {
@@ -187,6 +219,17 @@ public class UploadActivity extends AppCompatActivity {
         }
     }
 
+    private RequestBody createPart(String value) {
+        return RequestBody.create(MultipartBody.FORM, value);
+    }
+
+    private RequestBody createPartOrNull(String value) {
+        if (value == null || value.trim().isEmpty()) {
+            return null;
+        }
+        return createPart(value.trim());
+    }
+
     private File copyUriToTempFile(Uri uri, String originalFileName) {
         try {
             InputStream inputStream = getContentResolver().openInputStream(uri);
@@ -195,7 +238,7 @@ public class UploadActivity extends AppCompatActivity {
             }
 
             String safeName = (originalFileName == null || originalFileName.trim().isEmpty())
-                    ? "resume_upload"
+                    ? "resume_upload.pdf"
                     : originalFileName.replaceAll("[^a-zA-Z0-9._-]", "_");
             File tempFile = new File(getCacheDir(), safeName);
             FileOutputStream outputStream = new FileOutputStream(tempFile);
@@ -225,19 +268,11 @@ public class UploadActivity extends AppCompatActivity {
         if (fileName.endsWith(".pdf")) {
             return "application/pdf";
         }
-        if (fileName.endsWith(".doc")) {
-            return "application/msword";
-        }
-        if (fileName.endsWith(".docx")) {
-            return "application/vnd.openxmlformats-officedocument.wordprocessingml.document";
-        }
         return "application/octet-stream";
     }
 
     private boolean isSupportedMimeType(String mimeType) {
-        return "application/pdf".equals(mimeType)
-                || "application/msword".equals(mimeType)
-                || "application/vnd.openxmlformats-officedocument.wordprocessingml.document".equals(mimeType);
+        return "application/pdf".equals(mimeType);
     }
 
     private void saveAnalysisLocally(AnalysisResult result) {

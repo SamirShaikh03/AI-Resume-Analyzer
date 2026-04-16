@@ -23,6 +23,18 @@
         </activity>
 
         <activity
+            android:name=".RecruiterLoginActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".RecruiterSignupActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".RecruiterDashboardActivity"
+            android:exported="false" />
+
+        <activity
             android:name=".MainActivity"
             android:exported="false" />
 
